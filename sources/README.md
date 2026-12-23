@@ -507,3 +507,30 @@ See [machine-readable metadata](register.json) and the [claim register](../data/
 - Use: Facebook's February 2021 addition of man-made-origin claims to its removal list and its May 2021 reversal; corroborated by AFP and Reuters reports quoting Facebook's statement.
 - Limit: Republished AP copy; Facebook's statement quoted secondhand.
 - Review: Search results from several outlets read 2026-11-17; AP text consistent across copies.
+
+## S100
+
+[Lab Leak Fever (serialized adaptation)](https://www.protagonist-science.com/p/lab-leak-fever-serialized) — Philipp Markolin / Protagonist Science. Published: 2025.
+
+- Type: Book, serialized online by its author.
+- Use: The book's arguments for a market origin, its account of the Proximal Origin and Lancet authors, and its quotations.
+- Limit: Advocates a position and relies heavily on author interviews; adapted from the book, not the printed text.
+- Review: Chapters 1 to 11 read through a page-summarising tool 2026-12-23; chapter 12 not read (automated access blocked).
+
+## S101
+
+[Emails between Peter Daszak and Ralph Baric, 6 February 2020](https://usrtk.org/wp-content/uploads/2021/02/Baric_Daszak_email.pdf) — U.S. Right to Know (public-records release). Published: 2021-02.
+
+- Type: Public-records emails.
+- Use: Who wrote which line about not signing the Lancet statement.
+- Limit: Released by an advocacy organisation; selected correspondence, not the full exchange.
+- Review: Read through a page-summarising tool 2026-12-23; OCR text is garbled in places.
+
+## S102
+
+[Lab Leak Fever: footnotes to chapter 6](https://www.lab-leak-fever.com/footnotes-chapter-6) — Philipp Markolin. Published: not verified / dynamic page.
+
+- Type: Book notes.
+- Use: The sources the book gives for its account of the Lancet statement and Tedros's remarks.
+- Limit: Undated web page.
+- Review: Read through a page-summarising tool 2026-12-23.
