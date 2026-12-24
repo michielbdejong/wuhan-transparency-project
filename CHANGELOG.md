@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-12-23 — Lab Leak Fever comparison
+
+- Added a comparison with Philipp Markolin's *Lab Leak Fever* (`findings/lab-leak-fever.md`), including where the book has the stronger argument. Added sources S100–S102 and claims C91–C93.
+- Dated Andersen's 30% estimate to 11 June 2020, after Proximal Origin was published, in the journals dossier. The maintainer's blog post [Comparing Wuhan to Chornobyl](https://michielbdejong.com/blog/comparing-wuhan-to-chornobyl.html) is being updated with the same date.
+- Adopted "disclosure failure" as the project's description of the documented problems, instead of "cover-up".
+
 ## 2026-11-17 — Review follow-ups
 
 - Verified all 28 original sources against their citing claims and recorded the method and access limits for each source in the register. 24 were fully verified. Four were partly verified: Public's paywalled article and three pinned Wikipedia revisions, checked against live pages instead.

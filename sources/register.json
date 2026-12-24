@@ -672,6 +672,42 @@
       "limitations": "Republished AP copy; Facebook's statement quoted secondhand.",
       "review": "Search results from several outlets read 2026-11-17; AP text consistent across copies.",
       "reviewed_on": "2026-11-17"
+    },
+    {
+      "id": "S100",
+      "title": "Lab Leak Fever (serialized adaptation)",
+      "publisher": "Philipp Markolin / Protagonist Science",
+      "published": "2025",
+      "url": "https://www.protagonist-science.com/p/lab-leak-fever-serialized",
+      "type": "Book, serialized online by its author",
+      "supports": "The book's arguments for a market origin, its account of the Proximal Origin and Lancet authors, and its quotations.",
+      "limitations": "Advocates a position and relies heavily on author interviews; adapted from the book, not the printed text.",
+      "review": "Chapters 1 to 11 read through a page-summarising tool 2026-12-23; chapter 12 not read (automated access blocked).",
+      "reviewed_on": "2026-12-23"
+    },
+    {
+      "id": "S101",
+      "title": "Emails between Peter Daszak and Ralph Baric, 6 February 2020",
+      "publisher": "U.S. Right to Know (public-records release)",
+      "published": "2021-02",
+      "url": "https://usrtk.org/wp-content/uploads/2021/02/Baric_Daszak_email.pdf",
+      "type": "Public-records emails",
+      "supports": "Who wrote which line about not signing the Lancet statement.",
+      "limitations": "Released by an advocacy organisation; selected correspondence, not the full exchange.",
+      "review": "Read through a page-summarising tool 2026-12-23; OCR text is garbled in places.",
+      "reviewed_on": "2026-12-23"
+    },
+    {
+      "id": "S102",
+      "title": "Lab Leak Fever: footnotes to chapter 6",
+      "publisher": "Philipp Markolin",
+      "published": null,
+      "url": "https://www.lab-leak-fever.com/footnotes-chapter-6",
+      "type": "Book notes",
+      "supports": "The sources the book gives for its account of the Lancet statement and Tedros's remarks.",
+      "limitations": "Undated web page.",
+      "review": "Read through a page-summarising tool 2026-12-23.",
+      "reviewed_on": "2026-12-23"
     }
   ]
 }

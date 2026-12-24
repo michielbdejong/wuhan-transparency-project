@@ -30,6 +30,10 @@ Early doubts and later published conclusions may reflect learning; they may also
 
 Public's July 2023 article reports Andersen's rejection of its interpretation. This initial project has not adjudicated all disputed quotations or reviewed every message. It records the [release provenance](../research/slack-release-provenance.md) and treats a full comparison as open work. [S21]
 
+**Dated estimate.** On 11 June 2020, Andersen posted "Eddie: 80/20" and "Kristian: 70/30" (page SLACK_000287). About 20 minutes later Holmes gave his own figure as "90/10". The message does not label the two sides; the Senate committee reads it as a 30% probability of a laboratory origin for Andersen. This is almost three months after Proximal Origin was published, so it shows doubt after publication, not what Andersen thought when the paper appeared. [S93] [S22]
+
+**The authors' explanation.** *Lab Leak Fever*, which draws on interviews with them, says new pangolin and bat virus sequences in February 2020 changed their minds. See the [comparison](lab-leak-fever.md). [S100]
+
 Before alleging deception, identify the exact public claim, a genuinely inconsistent private statement at the relevant time, the surrounding exchange and the explanation offered.
 
 [S18]: https://pmc.ncbi.nlm.nih.gov/articles/PMC8215723/
@@ -42,3 +46,6 @@ Before alleging deception, identify the exact public claim, a genuinely inconsis
 [S90]: https://www.dailywire.com/news/how-a-covid-origins-study-went-from-conspiracy-theory-slayer-to-just-a-point-of-view
 [S91]: https://committees.parliament.uk/oralevidence/3211/html
 [S92]: https://www.timeshighereducation.com/news/under-fire-lancet-admits-conflict-interest-lab-leak-letter
+[S93]: https://www.hsgac.senate.gov/wp-content/uploads/slack-drop-AM.pdf
+[S22]: https://www.hsgac.senate.gov/media/reps/new-doc-drop-slack-messages-reveal-proximal-origin-authors-privately-doubted-the-science-behind-their-own-paper-coordinated-with-intelligence-community-and-nih/
+[S100]: https://www.protagonist-science.com/p/lab-leak-fever-serialized

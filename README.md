@@ -26,6 +26,7 @@ This initial edition was assembled on **14 November 2026**. It includes evidence
 | [EcoHealth Alliance and NIH](findings/ecohealth-and-nih.md) | Reporting, oversight, responses and administrative findings |
 | [Journals and Proximal Origin authors](findings/journals-and-authors.md) | Disclosure, strength of conclusions and editorial review |
 | [Wikipedia](findings/wikipedia.md) | Specific updates and accurate representation of uncertainty |
+| [Lab Leak Fever](findings/lab-leak-fever.md) | Comparison with a book arguing for a market origin |
 
 ## Concrete proposals
 
